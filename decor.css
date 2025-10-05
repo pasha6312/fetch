@@ -1,0 +1,73 @@
+#app {
+  background-color: #C4C4C4;
+  width: 661px;
+  height: 763px;
+  margin: 0 auto;
+  padding: 1px;
+  display: grid;
+}
+
+#search {
+  font-size: 48px;
+  font-family: "Roboto", sans-serif;
+  padding: 5px 13px 1px 13px;
+  width: 500px;
+  height: 61px;
+  background-color: white;
+  margin: 62px 0 0 66px;
+}
+
+.ddMenu {
+  width: 500px;
+  height: 44px;
+  font-size: 30px;
+  font-family: "Roboto", sans-serif;
+  padding: 0 13px 0 13px;
+  border: black 2px solid;
+  background-color: #E3E3E3;
+  margin: 0 auto 0 auto;
+  cursor: pointer;
+}
+
+.result {
+  height: 303px;
+  margin: 45px auto 72px auto;
+  vertical-align: bottom;
+  align-self: end;
+}
+
+.repository {
+  position: relative;
+  font-size: 24px;
+  display: grid;
+  width: 500px;
+  height: 100px;
+  padding: 6px 16px 0 16px;
+  background-color: #E27BEB;
+  border: 1px solid black;
+}
+
+.xMark {
+  cursor: pointer;
+  position: absolute;
+  left: 80%;
+  top: 50%;
+}
+
+.xMark:before, .xMark:after {
+  content: "";
+  position: absolute;
+  width: 57px;
+  height: 4px;
+  background: red;
+}
+
+.xMark:after {
+  rotate: 45deg;
+}
+
+.xMark:before {
+  rotate: -45deg;
+}
+
+/*# sourceMappingURL=decor.css.map */
